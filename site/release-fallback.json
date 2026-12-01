@@ -1,0 +1,15 @@
+{
+  "apk": {
+    "size": 69324220,
+    "browser_download_url": "https://github.com/sdjahkd/TextSnap-Downloads/releases/download/v1.5.0-preview/TextSnap-1.5.0-Preview-ARM64-Debug.apk",
+    "name": "TextSnap-1.5.0-Preview-ARM64-Debug.apk",
+    "digest": "e7daaa536dbfbea0c85654d862062402d2b04a92f788658e817034a11a362725"
+  },
+  "checksum_url": "https://github.com/sdjahkd/TextSnap-Downloads/releases/download/v1.5.0-preview/SHA256SUMS.txt",
+  "release": {
+    "url": "https://github.com/sdjahkd/TextSnap-Downloads/releases/tag/v1.5.0-preview",
+    "published_at": "2026-12-01T07:09:50Z",
+    "tag": "v1.5.0-preview",
+    "name": "TextSnap 1.5.0 Preview"
+  }
+}
