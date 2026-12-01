@@ -1,0 +1,1 @@
+e7daaa536dbfbea0c85654d862062402d2b04a92f788658e817034a11a362725  TextSnap-1.5.0-Preview-ARM64-Debug.apk
