@@ -51,3 +51,29 @@ small{display:block;color:#4b5c7c;font-weight:400;line-height:1.5}.section{paddi
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 @media(max-width:840px){.hero::before{right:0}}
 @media(max-width:380px){.nav{gap:6px}.nav .brand{font-size:1rem;gap:6px}.nav .brand img{width:30px;height:30px}}
+
+/* Responsive refinements */
+@media (min-width:841px) and (max-width:1050px){
+  .nav{gap:8px}
+  .hero{grid-template-columns:1.1fr .9fr;padding-inline:8px}
+  .hero-art{height:460px}
+  .hero-phone{width:220px}
+  .showcase{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  .showcase figure{max-width:220px;width:100%;justify-self:center}
+}
+@media (max-width:840px){
+  .nav-actions .button{min-height:44px}
+  .links.open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+  .links a{display:flex;align-items:center;min-height:44px;padding-inline:12px}
+  .steps{display:grid;gap:8px}
+}
+@media (max-width:520px){
+  .buttons{display:grid;grid-template-columns:minmax(0,1fr)}
+  .buttons .button{width:100%;white-space:normal;text-align:center}
+  .showcase{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(148px,61%);grid-template-columns:none;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;overscroll-behavior-inline:contain;padding:6px 5px 12px}
+  .showcase figure{scroll-snap-align:start}
+  .footer .wrap{align-items:flex-start;flex-direction:column}
+}
+@media (max-width:360px){
+  .feature-grid{grid-template-columns:1fr}
+}
